@@ -1,0 +1,17 @@
+{
+  "name": "whythread",
+  "owner": {
+    "name": "WhyThread",
+    "url": "https://whythread.com"
+  },
+  "description": "WhyThread for Claude Code: review MCP tool definitions and inspect recorded conversation evidence.",
+  "plugins": [
+    {
+      "name": "whythread",
+      "source": "./plugins/whythread",
+      "description": "Review your MCP server’s tool definitions and inspect recorded conversation outcomes in your WhyThread workspace.",
+      "category": "development",
+      "tags": ["mcp", "observability", "tool-definitions"]
+    }
+  ]
+}
