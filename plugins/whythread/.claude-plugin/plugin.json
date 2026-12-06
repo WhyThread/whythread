@@ -4,7 +4,7 @@
   "version": "0.2.2",
   "description": "Review your MCP server’s tool definitions and inspect recorded conversation outcomes in your signed-in WhyThread workspace. Can save reviews, goals and source selections after approval.",
   "author": {
-    "name": "WhyThread",
+    "name": "Commit Muse LLC",
     "url": "https://whythread.com"
   },
   "homepage": "https://whythread.com/mcp/support",
