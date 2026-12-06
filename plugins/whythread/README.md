@@ -24,6 +24,10 @@ The first WhyThread tool call opens a browser sign-in with your WhyThread accoun
 
 ## Privacy
 
+Operated by Commit Muse LLC, United States. Saved records stay until the workspace owner deletes them; disconnecting keeps history. Preserved archives and private backup copies are explained in the policy.
+
+Terms of Service: https://whythread.com/terms.
+
 Connector privacy page: https://whythread.com/mcp/privacy. It covers what is stored, token lifetimes, how long reviews are kept, and how to disconnect or delete your data.
 
 ## Support
